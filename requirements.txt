@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+groq
+python-dotenv
+SpeechRecognition
+gTTS
+pydantic
+streamlit
+audio-recorder-streamlit
+requests
+python-multipart

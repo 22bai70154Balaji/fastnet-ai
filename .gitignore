@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Database
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
